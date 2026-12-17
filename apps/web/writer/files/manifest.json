@@ -1,0 +1,39 @@
+{
+  "id": "writer",
+  "name": "Writer",
+  "version": "1.0.0",
+  "version_code": 1,
+  "min_os": "0.7.5",
+  "platforms": [
+    "esp32s3"
+  ],
+  "description": "Word processor that works offline: styles, tables, images, links, table of contents, spell check. Documents are Word files (.docx) on the device or this computer; it also opens OpenDocument (.odt), RTF, Markdown, text, HTML and CSV, and a draft keeps every change.",
+  "category": "productivity",
+  "runtime": "web",
+  "entry_service": "none",
+  "web_route": "/apps/writer/",
+  "icon": "icon.svg",
+  "permissions": [
+    "ai.cloud"
+  ],
+  "mounts": {},
+  "handles": {
+    "role": "editor",
+    "extensions": [
+      "docx",
+      "odt",
+      "rtf",
+      "nwriter"
+    ]
+  },
+  "subscribes": [],
+  "publishes": [],
+  "power": {
+    "budget_class": "low",
+    "wants_wakeup": []
+  },
+  "mesh": {
+    "exposes": [],
+    "consumes": []
+  }
+}

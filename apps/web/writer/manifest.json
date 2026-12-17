@@ -1,0 +1,26 @@
+{
+  "id": "writer",
+  "kind": "web",
+  "version": "1.0.0",
+  "version_code": 1,
+  "min_os": "0.7.5",
+  "category": "office",
+  "name": {
+    "it": "Writer",
+    "en": "Writer",
+    "es": "Writer",
+    "fr": "Writer",
+    "de": "Writer"
+  },
+  "description": {
+    "it": "Videoscrittura offline: apre e salva Word (.docx), apre ODT/RTF/MD; tabelle, immagini, correttore, ANIMA.",
+    "en": "Offline word processor: opens and saves Word (.docx), opens ODT/RTF/MD; tables, images, spell check, ANIMA.",
+    "es": "Procesador de textos sin conexion: abre y guarda Word (.docx), abre ODT/RTF/MD; tablas, imagenes, ANIMA.",
+    "fr": "Traitement de texte hors ligne : ouvre et enregistre Word (.docx), ouvre ODT/RTF/MD ; tableaux, ANIMA.",
+    "de": "Offline-Textverarbeitung: oeffnet und speichert Word (.docx), oeffnet ODT/RTF/MD; Tabellen, Bilder, ANIMA."
+  },
+  "author": "davslinker, indecenti",
+  "license": "AGPL-3.0-or-later",
+  "source": "https://github.com/indecenti/nucleo-webos/tree/main/apps/writer",
+  "permissions": []
+}

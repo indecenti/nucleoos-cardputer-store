@@ -1,3 +1,3 @@
 nucleoos-cardputer-sig-v1
 key 7144a7c1dde55968
-sig MEYCIQC3bOrh3MD5D7xMTPZifCuwkGi3UyonT7I/z26UnNk7MQIhAIsJzD4tTn5lBikIluRUYKaAx6I3/6zHLHJ8ezVS6tRK
+sig MEUCIAmi52L71dQVd2RHhUmEJyMkdPhFccsKASzU8sI+K3UWAiEAjJwuea5tYHGlZqw/LSZbDCjAwXVPewtwsj6mpiKWBqQ=
